@@ -1,43 +1,72 @@
 # Kest — Service Icon Assets
 
-This repository contains service identification icons used by **Kest**, an independent application for tracking subscriptions and recurring expenses.
+This repository contains service identification icons used by **Kest**, an independent application for managing subscriptions and recurring expenses.
 
-The assets help users visually identify third-party services, including streaming platforms, telecommunications providers, fitness centers, insurance companies, educational services, and other recurring-payment providers.
+**Official website:** https://getkest.com
+
+**Support and intellectual property contact:** touchapps.support@gmail.com
+
+## Purpose of This Repository
+
+Kest helps users identify and organize recurring expenses, including subscriptions, internet services, fitness memberships, insurance plans, educational services, and other periodic payments.
+
+The icons in this repository are intended to help users recognize the services they choose to track.
+
+This repository is maintained as an asset source for Kest. It is not presented as a standalone brand asset library or an official distribution channel for third-party trademarks.
 
 ## Third-Party Trademarks and Copyright
 
-All third-party company names, trademarks, logos, and brand assets belong to their respective owners.
+Company names, trademarks, logos, and other third-party brand assets are the property of their respective owners.
 
-These assets are displayed solely for the purpose of identifying services that users may choose to track in Kest.
+Kest uses these assets for service identification purposes.
 
-Kest is an independent application and is not affiliated with, sponsored by, endorsed by, or officially associated with the companies represented by these assets, unless expressly stated otherwise.
+Kest is an independent application. Unless expressly stated otherwise, Kest is **not affiliated with, sponsored by, endorsed by, or officially associated with** any of the companies represented by these assets.
 
-The inclusion of a company or its logo does not imply a commercial partnership or endorsement.
+The appearance of a brand or logo does not imply a partnership, endorsement, or commercial relationship.
 
-## Usage and Licensing
+## Rights and Licensing
 
-This repository is maintained to support the Kest application's service identification functionality.
+Kest does not claim ownership of third-party trademarks, logos, or copyrighted brand artwork.
 
-No ownership of third-party trademarks, logos, or copyrighted artwork is claimed by the Kest project.
+No license to reproduce, redistribute, modify, sublicense, or commercially exploit third-party brand assets is granted by this repository.
 
-**No license to reproduce, redistribute, modify, or commercially exploit third-party brand assets is granted by this repository.**
+Access to a file does not imply permission to reuse it. Any such use remains subject to applicable law and the rights and policies of the respective rights holders.
 
-Any use of these assets remains subject to the rights and applicable policies of their respective owners.
+Assets created and owned by Kest are distinct from third-party brand assets.
 
-## Trademark and Copyright Concerns
+## Brand Owners — Correction and Removal Requests
 
-We respect the intellectual property rights of third parties.
+We respect the intellectual property rights of trademark owners, copyright holders, and their authorized representatives.
 
-If you are a trademark owner, copyright holder, or authorized representative and believe that an asset should be corrected, attributed differently, or removed, please contact:
+If you represent a company whose trademark, logo, or brand asset appears in Kest or this repository and have concerns about its use, we welcome direct contact to discuss correction, attribution, replacement, or removal.
 
-**touchapps.support@gmail.com**
+**Contact:** touchapps.support@gmail.com
 
-Please include the company or brand name, the asset URL, and a brief description of your request.
+**Website:** https://getkest.com
 
-Requests will be reviewed, and appropriate corrective action will be taken where warranted.
+When contacting us, please provide, where possible:
 
-## About Kest
+- The name of the brand or company.
+- The logo or asset concerned, or a link to it.
+- A description of the concern or requested action.
+- Information sufficient to establish your relationship to the rights holder.
 
-Kest helps users organize and monitor recurring expenses.
+Requests will be reviewed in good faith, and appropriate corrective action will be taken when warranted, including removal of the relevant asset where necessary.
 
-This repository provides visual identification assets only. It does not contain user financial data, subscription records, or account information.
+We encourage rights holders to contact us directly whenever practical so that concerns can be addressed cooperatively.
+
+This contact process does not restrict any rights or remedies available to the rights holder.
+
+## Asset Accuracy
+
+We aim to represent third-party brands accurately and avoid misleading or unrelated imagery.
+
+Brand identities may change over time. If an asset is outdated, incorrectly attributed, or does not accurately represent its associated service, please contact us using the address above.
+
+## Disclaimer
+
+Kest does not guarantee the accuracy, continued availability, or current status of third-party services represented by these assets.
+
+All trademarks and brand identities remain subject to the rights of their respective owners.
+
+For information about the application, visit https://getkest.com.
