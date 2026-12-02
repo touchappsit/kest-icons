@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Logo Resservo: 3 tiles geométricas en diagonal con gradient cálido naranja → rojo → crimson -->
+  <!-- Cada tile es un rounded square; el solapamiento crea blend tonal natural -->
+
+  <!-- Tile 1: naranja, top-left -->
+  <rect x="3" y="2" width="15" height="15" rx="3" fill="#FB8E28" opacity="0.95"/>
+  <!-- Tile 2: rojo vibrante, middle (overlap con la 1) -->
+  <rect x="8.5" y="8.5" width="15" height="15" rx="3" fill="#E63946" opacity="0.88"/>
+  <!-- Tile 3: deep crimson, bottom-right (overlap con la 2) -->
+  <rect x="14" y="15" width="15" height="15" rx="3" fill="#AF0E18" opacity="0.95"/>
+</svg>
