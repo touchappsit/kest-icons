@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Capa_1" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="Degradado_sin_nombre_4" x1="49.54" y1="610.5" x2="49.54" y2="658.12" gradientTransform="translate(0 690) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a11b20" />
+      <stop offset=".07" stop-color="#ac1b21" />
+      <stop offset=".27" stop-color="#c31c22" />
+      <stop offset=".47" stop-color="#d41c23" />
+      <stop offset=".7" stop-color="#de1c24" />
+      <stop offset=".99" stop-color="#e11c24" />
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_2" x1="16.07" y1="665.24" x2="71.17" y2="665.24" gradientTransform="translate(0 690) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe600" />
+      <stop offset=".31" stop-color="#fde301" />
+      <stop offset=".54" stop-color="#f8d903" />
+      <stop offset=".75" stop-color="#efc907" />
+      <stop offset=".95" stop-color="#e3b20c" />
+      <stop offset="1" stop-color="#dfab0e" />
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_3" x1="22.44" y1="612.03" x2="22.44" y2="675.86" gradientTransform="translate(0 690) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0080c4" />
+      <stop offset=".29" stop-color="#007ec1" />
+      <stop offset=".51" stop-color="#0077b7" />
+      <stop offset=".71" stop-color="#006ba7" />
+      <stop offset=".9" stop-color="#005a90" />
+      <stop offset="1" stop-color="#004f80" />
+    </linearGradient>
+  </defs>
+  <path class="cls-1" d="M35.82,34.08c8.33,4.79,8.6,14.93,8.6,14.93,0,0,.45,16.52-24.9,26.5h.02c4.87,2.55,10.41,3.98,16.28,3.98,13.08,0,24.5-7.12,30.62-17.71l.02-.03s26-2.3,4.7-19.32c-21.3-17.02-35.34-8.37-35.34-8.37h0Z" fill="url(#Degradado_sin_nombre_4)" />
+  <path class="cls-3" d="M27.23,49.01c-.02-9.63,8.6-14.93,8.6-14.93,0,0,14.04-8.65,35.34,8.37v-.03c-.24-5.5-1.77-11.02-4.71-16.12-6.54-11.36-18.4-17.72-30.61-17.74h-.03s-14.99-21.43-19.04,5.58c-4.05,27.01,10.44,34.87,10.44,34.87h0Z" fill="url(#Degradado_sin_nombre_2)" />
+  <path class="cls-2" d="M44.43,49.01c-8.3,4.84-17.2,0-17.2,0,0,0-14.49-7.87-10.44-34.87h-.02c-4.63,2.97-8.63,7.06-11.57,12.16-6.54,11.36-6.1,24.84-.02,35.45v.03s-11,23.73,14.35,13.74c25.35-9.99,24.9-26.5,24.9-26.5h0s0,0,0,0Z" fill="url(#Degradado_sin_nombre_3)" />
+</svg>
